@@ -4,7 +4,7 @@ Logging & Visualization
 Logging in `Pipelines <https://open-metric-learning.readthedocs.io/en/latest/oml/pipelines_general.html>`_
 ===========================================================================================================
 
-There are several loggers integrated with Pipelines. You can also `use your custom logger <file:///Users/alex/Projects/open-metric-learning/docs/build/html/feature_extraction/pipelines.html#customization>`_.
+There are several loggers integrated with Pipelines. You can also `use your custom logger <https://github.com/OML-Team/open-metric-learning/tree/main/pipelines/features_extraction#customization>`_.
 
 
 * `Tensorboard <https://lightning.ai/docs/pytorch/stable/api/lightning.pytorch.loggers.tensorboard.html#module-lightning.pytorch.loggers.tensorboard>`_ — is active by default if there is no ``logger`` in config.
@@ -130,32 +130,37 @@ Logging in Python
 Using Lightning
 """""""""""""""
 
-Take a look at the following example:
-`Training + Validation [Lightning and logging] <https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html>`_.
-It shows how to use each of: `Tensorboard <https://pytorch.org/docs/stable/tensorboard.html>`_,
+Take a look at the example of usage the following loggers:
+`Tensorboard <https://pytorch.org/docs/stable/tensorboard.html>`_,
 `MLFlow <mlflow.org>`_,
 `ClearML <https://clear.ml/>`_,
 `Neptune <https://neptune.ai/>`_ or
 `WandB <https://wandb.ai/site>`_.
 
+.. raw:: html
+
+    <details>
+    <summary><b>See example</b></summary>
+
+.. mdinclude:: ../../../docs/readme/examples_source/extractor/train_val_pl.md
+
+.. raw:: html
+
+    </details>
+    <br>
+
 Using plain Python
 """"""""""""""""""
 
 Log whatever information you want using the tool of your choice.
-We just provide some tips on how to get this information.
-There are two main sources of logs:
+Just take a look at:
 
 * Criterion (loss). Some of the built-in OML's losses have their unique additional statistics,
-  which is stored in the ``last_logs`` field. See **Training** in the `examples <https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html>`_.
+  which is stored in the ``last_logs`` field. See the training `example <https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html>`_.
 
-* Metrics calculator — `EmbeddingMetrics <https://open-metric-learning.readthedocs.io/en/latest/contents/metrics.html#embeddingmetrics>`_.
-  It has plenty of methods useful for logging. See **Validation** in the `examples <https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html>`_.
+* `RetrievalResults.visualize()  <https://open-metric-learning.readthedocs.io/en/latest/contents/retrieval.html#oml.retrieval.retrieval_results.RetrievalResults.visualize>`_
 
-We also recommend you take a look at:
+* `ViTExtractor.draw_attention() <https://open-metric-learning.readthedocs.io/en/latest/contents/models.html#oml.models.vit_dino.extractor.ViTExtractor.draw_attention>`_
 
-* `Visualisation notebook <https://github.com/OML-Team/open-metric-learning/blob/main/pipelines/features_extraction/visualization.ipynb>`_
-  for interactive errors analysis and visualizing attention maps.
+* `ResnetExtractor.draw_gradcam() <https://open-metric-learning.readthedocs.io/en/latest/contents/models.html#oml.models.resnet.extractor.ResnetExtractor.draw_gradcam>`_
 
-* `ViTExtractor.draw_attention() <https://open-metric-learning.readthedocs.io/en/latest/contents/models.html#oml.models.vit.vit.ViTExtractor.draw_attention>`_
-
-* `ResnetExtractor.draw_gradcam() <https://open-metric-learning.readthedocs.io/en/latest/contents/models.html#oml.models.resnet.ResnetExtractor.draw_gradcam>`_

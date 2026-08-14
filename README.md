@@ -5,10 +5,9 @@
 [![Documentation Status](https://readthedocs.org/projects/open-metric-learning/badge/?version=latest)](https://open-metric-learning.readthedocs.io/en/latest/?badge=latest)
 [![PyPI Status](https://pepy.tech/badge/open-metric-learning)](https://pepy.tech/project/open-metric-learning)
 [![Pipi version](https://img.shields.io/pypi/v/open-metric-learning.svg)](https://pypi.org/project/open-metric-learning/)
-[![python](https://img.shields.io/badge/python_3.8-passing-success)](https://github.com/OML-Team/open-metric-learning/actions/workflows/tests.yaml/badge.svg?)
-[![python](https://img.shields.io/badge/python_3.9-passing-success)](https://github.com/OML-Team/open-metric-learning/actions/workflows/tests.yaml/badge.svg?)
 [![python](https://img.shields.io/badge/python_3.10-passing-success)](https://github.com/OML-Team/open-metric-learning/actions/workflows/tests.yaml/badge.svg?)
 [![python](https://img.shields.io/badge/python_3.11-passing-success)](https://github.com/OML-Team/open-metric-learning/actions/workflows/tests.yaml/badge.svg?)
+[![python](https://img.shields.io/badge/python_3.12-passing-success)](https://github.com/OML-Team/open-metric-learning/actions/workflows/tests.yaml/badge.svg?)
 
 
 OML is a PyTorch-based framework to train and validate the models producing high-quality embeddings.
@@ -16,14 +15,15 @@ OML is a PyTorch-based framework to train and validate the models producing high
 ### Trusted by
 
 <div align="center">
-<a href="https://docs.neptune.ai/integrations/community_developed/" target="_blank"><img src="https://security.neptune.ai/api/share/b707f1e8-e287-4f01-b590-39a6fa7e9faa/logo.png" width="100"/></a>ㅤㅤ
+<a href="https://docs.neptune.ai/integrations/community_developed/" target="_blank"><img src="https://i.ibb.co/bMDShKDx/neptune-logo-less-margin-e1611939742683.png" width="100"/></a>ㅤㅤ
 <a href="https://www.newyorker.de/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/New_Yorker.svg/1280px-New_Yorker.svg.png" width="100"/></a>ㅤㅤ
 <a href="https://www.epoch8.co/" target="_blank"><img src="https://i.ibb.co/GdNVTyt/Screenshot-2023-07-04-at-11-19-24.png" width="100"/></a>ㅤㅤ
 <a href="https://www.meituan.com" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/61/Meituan_English_Logo.png" width="100"/></a>ㅤㅤ
 <a href="https://constructor.io/" target="_blank"><img src="https://rethink.industries/wp-content/uploads/2022/04/constructor.io-logo.png" width="100"/></a>ㅤㅤ
-<a href="https://edgify.ai/" target="_blank"><img src="https://edgify.ai/wp-content/themes/edgifyai/dist/assets/logo.svg" width="100" height="30"/></a>ㅤㅤ
-<a href="https://inspector-cloud.ru/" target="_blank"><img src="https://thumb.tildacdn.com/tild6533-6433-4137-a266-613963373637/-/resize/540x/-/format/webp/photo.png" width="100" height="30"/></a>
-
+<a href="https://edgify.ai/" target="_blank"><img src="https://edgify.ai/wp-content/uploads/2024/04/new-edgify-logo.svg" width="100" height="30"/></a>ㅤㅤ
+<a href="https://inspector-cloud.ru/" target="_blank"><img src="https://thumb.tildacdn.com/tild6533-6433-4137-a266-613963373637/-/resize/540x/-/format/webp/photo.png" width="150" height="30"/></a>ㅤㅤ
+<a href="https://yango-tech.com/" target="_blank"><img src="https://yango-backend.sborkademo.com/media/pages/home/205f66f309-1717169752/opengr4-1200x630-crop-q85.jpg" width="100" height="30"/></a>ㅤㅤ
+<a href="https://www.adagrad.ai/" target="_blank"><img src="https://cdn.prod.website-files.com/619cafd224a31d1835ece5bd/66b5e8e2818e2231e4734805_Frame%201.2.png" width="100" height="30"/></a>
 
 <a href="https://www.ox.ac.uk/" target="_blank"><img src="https://i.ibb.co/zhWL6tD/21-05-2019-16-08-10-6922268.png" width="120"/></a>ㅤㅤ
 <a href="https://www.hse.ru/en/" target="_blank"><img src="https://www.hse.ru/data/2020/11/16/1367274044/HSE_University_blue.jpg.(230x86x123).jpg" width="100"/></a>
@@ -39,7 +39,12 @@ universities who have used OML in their theses.
 
 <div align="left">
 
-## [FAQ](https://open-metric-learning.readthedocs.io/en/latest/oml/faq.html)
+
+
+## [Documentation](https://open-metric-learning.readthedocs.io/en/latest/index.html)
+
+<details>
+<summary>FAQ</summary>
 
 <details>
 <summary>Why do I need OML?</summary>
@@ -77,7 +82,7 @@ Well, it makes sense as a starting point. But there are several possible drawbac
 
 [PML](https://github.com/KevinMusgrave/pytorch-metric-learning) is the popular library for Metric Learning,
 and it includes a rich collection of losses, miners, distances, and reducers; that is why we provide straightforward
-[examples](https://github.com/OML-Team/open-metric-learning#usage-with-pytorch-metric-learning) of using them with OML.
+[examples](https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html#usage-with-pytorch-metric-learning) of using them with OML.
 Initially, we tried to use PML, but in the end, we came up with our library, which is more pipeline / recipes oriented.
 That is how OML differs from PML:
 
@@ -98,7 +103,7 @@ That is how OML differs from PML:
 * OML is integrated with [PyTorch Lightning](https://www.pytorchlightning.ai/), so, we can use the power of its
   [Trainer](https://pytorch-lightning.readthedocs.io/en/stable/common/trainer.html).
   This is especially helpful when we work with DDP, so, you compare our
-  [DDP example](https://open-metric-learning.readthedocs.io/en/latest/examples/python.html)
+  [DDP example](https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html#usage-with-pytorch-lightning)
   and the
   [PMLs one](https://github.com/KevinMusgrave/pytorch-metric-learning/blob/master/examples/notebooks/DistributedTripletMarginLossMNIST.ipynb).
   By the way, PML also has [Trainers](https://kevinmusgrave.github.io/pytorch-metric-learning/trainers/), but it's not
@@ -227,7 +232,7 @@ OML with your favourite framework after the implementation of the necessary wrap
 Yes. To run the experiment with [Pipelines](https://github.com/OML-Team/open-metric-learning/blob/main/pipelines/)
 you only need to write a converter
 to our format (it means preparing the
-`.csv` table with 5 predefined columns).
+`.csv` table with a few predefined columns).
 That's it!
 
 Probably we already have a suitable pre-trained model for your domain
@@ -235,28 +240,29 @@ in our *Models Zoo*. In this case, you don't even need to train it.
 </p>
 </details>
 
+
 <details>
-<summary>Can OML process texts, sounds and other modalities?</summary>
+<summary>Can I export models to ONNX?</summary>
 <p>
 
-You can adapt OML to make it work not only with images.
-Just open one of the examples and replace `Dataset` remaining the rest of the pipeline the same or almost the same.
-There is several people who successfully used OML for texts in their real-world projects.
-
-Unfortunately, we don't have ready-to-use tutorials for this kind of usage at the moment.
-
+Currently, we don't support exporting models to ONNX directly.
+However, you can use the built-in PyTorch capabilities to achieve this. For more information, please refer to this [issue](https://github.com/OML-Team/open-metric-learning/issues/592).
 </p>
 </details>
 
-## [Documentation](https://open-metric-learning.readthedocs.io/en/latest/index.html)
+</details>
 
-* [**DOCUMENTATION**](https://open-metric-learning.readthedocs.io/en/latest/index.html)
-* **TUTORIAL TO START WITH:**
+
+[DOCUMENTATION](https://open-metric-learning.readthedocs.io/en/latest/index.html)
+
+TUTORIAL TO START WITH:
 [English](https://medium.com/@AlekseiShabanov/practical-metric-learning-b0410cda2201) |
 [Russian](https://habr.com/ru/company/ods/blog/695380/) |
 [Chinese](https://zhuanlan.zhihu.com/p/683102241)
 
----
+<details>
+<summary>MORE</summary>
+
 * The
 [DEMO](https://dapladoc-oml-postprocessing-demo-srcappmain-pfh2g0.streamlit.app/)
 for our paper
@@ -268,237 +274,588 @@ for our paper
 * The report for Berlin-based meetup: "Computer Vision in production". November, 2022.
 [Link](https://drive.google.com/drive/folders/1uHmLU8vMrMVMFodt36u0uXAgYjG_3D30?usp=share_link)
 
+</details>
+
 ## [Installation](https://open-metric-learning.readthedocs.io/en/latest/oml/installation.html)
 
-OML is available in PyPI:
-
 ```shell
-pip install -U open-metric-learning
+pip install -U open-metric-learning  # minimum dependencies
+pip install -U open-metric-learning[nlp]
+pip install -U open-metric-learning[audio]
+pip install -U open-metric-learning[pipelines]
+
+# in the case of conflicts install without dependencies and manage versions manually:
+pip install --no-deps open-metric-learning
 ```
 
-You can also pull the prepared image from DockerHub...
 
-```shell
-docker pull omlteam/oml:gpu
-docker pull omlteam/oml:cpu
+## OML features
+
+<div style="overflow-x: auto;">
+
+<table style="width: 100%; border-collapse: collapse; border-spacing: 0; margin: 0; padding: 0;">
+
+<tr>
+</tr>
+
+<tr>
+<td style="text-align: left;">
+<a href="https://open-metric-learning.readthedocs.io/en/latest/contents/losses.html"> <b>Losses</b></a> |
+<a href="https://open-metric-learning.readthedocs.io/en/latest/contents/miners.html"> <b>Miners</b></a>
+
+```python
+miner = AllTripletsMiner()
+miner = NHardTripletsMiner()
+miner = MinerWithBank()
+...
+criterion = TripletLossWithMiner(0.1, miner)
+criterion = ArcFaceLoss()
+criterion = SurrogatePrecision()
 ```
+
+</td>
+<td style="text-align: left;">
+<a href="https://open-metric-learning.readthedocs.io/en/latest/contents/samplers.html"> <b>Samplers</b></a>
+
+```python
+labels = train.get_labels()
+l2c = train.get_label2category()
+
+
+sampler = BalanceSampler(labels)
+sampler = CategoryBalanceSampler(labels, l2c)
+sampler = DistinctCategoryBalanceSampler(labels, l2c)
+```
+
+</td>
+</tr>
+
+<tr>
+</tr>
+
+<tr>
+<td style="text-align: left;">
+<a href="https://github.com/OML-Team/open-metric-learning/tree/main/pipelines/"><b>Configs support</b></a>
+
+```yaml
+max_epochs: 10
+sampler:
+  name: balance
+  args:
+    n_labels: 2
+    n_instances: 2
+```
+
+</td>
+<td style="text-align: left;">
+<a href="https://github.com/OML-Team/open-metric-learning?tab=readme-ov-file#zoo"><b>Pre-trained models of different modalities</b></a>
+
+```python
+model_hf = AutoModel.from_pretrained("roberta-base")
+tokenizer = AutoTokenizer.from_pretrained("roberta-base")
+extractor_txt = HFWrapper(model_hf)
+
+extractor_img = ViTExtractor.from_pretrained("vits16_dino")
+transforms, _ = get_transforms_for_pretrained("vits16_dino")
+
+extractor_audio = ECAPATDNNExtractor.from_pretrained()
+```
+
+</td>
+</tr>
+
+<tr>
+</tr>
+
+<tr>
+<td style="text-align: left;">
+<a href="https://open-metric-learning.readthedocs.io/en/latest/postprocessing/algo_examples.html"><b>Post-processing</b></a>
+
+```python
+emb = inference(extractor, dataset)
+rr = RetrievalResults.from_embeddings(emb, dataset)
+
+postprocessor = AdaptiveThresholding()
+rr_upd = postprocessor.process(rr, dataset)
+```
+
+</td>
+<td style="text-align: left;">
+<a href="https://open-metric-learning.readthedocs.io/en/latest/postprocessing/siamese_examples.html"><b>Post-processing by NN</b></a> |
+<a href="https://github.com/OML-Team/open-metric-learning/tree/main/pipelines/postprocessing/pairwise_postprocessing"><b>Paper</b></a>
+
+```python
+embeddings = inference(extractor, dataset)
+rr = RetrievalResults.from_embeddings(embeddings, dataset)
+
+postprocessor = PairwiseReranker(ConcatSiamese(), top_n=3)
+rr_upd = postprocessor.process(rr, dataset)
+```
+
+</td>
+</tr>
+
+<tr>
+</tr>
+
+<tr>
+<td style="text-align: left;">
+<a href="https://open-metric-learning.readthedocs.io/en/latest/oml/logging.html#"><b>Logging</b></a><br>
+
+```python
+logger = TensorBoardPipelineLogger()
+logger = NeptunePipelineLogger()
+logger = WandBPipelineLogger()
+logger = MLFlowPipelineLogger()
+logger = ClearMLPipelineLogger()
+```
+
+</td>
+<td style="text-align: left;">
+<a href="https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html#usage-with-pytorch-metric-learning"><b>PML</b></a><br>
+
+```python
+from pytorch_metric_learning import losses
+
+criterion = losses.TripletMarginLoss(0.2, "all")
+pred = ViTExtractor()(data)
+criterion(pred, gts)
+```
+
+</td>
+</tr>
+
+<tr>
+</tr>
+
+<tr>
+<td style="text-align: left;"><a href="https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html#handling-categories"><b>Categories support</b></a>
+
+```python
+# train
+loader = DataLoader(CategoryBalanceSampler())
+
+# validation
+rr = RetrievalResults.from_embeddings()
+m.calc_retrieval_metrics_rr(rr, query_categories)
+```
+
+</td>
+<td style="text-align: left;"><a href="https://open-metric-learning.readthedocs.io/en/latest/contents/metrics.html"><b>Misc metrics</b></a>
+
+```python
+embeddigs = inference(model, dataset)
+rr = RetrievalResults.from_embeddings(embeddings, dataset)
+
+m.calc_retrieval_metrics_rr(rr, precision_top_k=(5,))
+m.calc_fnmr_at_fmr_rr(rr, fmr_vals=(0.1,))
+m.calc_topological_metrics(embeddings, pcf_variance=(0.5,))
+```
+
+</td>
+</tr>
+
+<tr>
+</tr>
+
+<tr>
+<td style="text-align: left;">
+<a href="https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html#usage-with-pytorch-lightning"><b>Lightning</b></a><br>
+
+```python
+import pytorch_lightning as pl
+
+model = ViTExtractor.from_pretrained("vits16_dino")
+clb = MetricValCallback(EmbeddingMetrics(dataset))
+module = ExtractorModule(model, criterion, optimizer)
+
+trainer = pl.Trainer(max_epochs=3, callbacks=[clb])
+trainer.fit(module, train_loader, val_loader)
+```
+
+</td>
+<td style="text-align: left;">
+<a href="https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html#usage-with-pytorch-lightning"><b>Lightning DDP</b></a><br>
+
+```python
+clb = MetricValCallback(EmbeddingMetrics(val))
+module = ExtractorModuleDDP(
+    model, criterion, optimizer, train, val
+)
+
+ddp = {"devices": 2, "strategy": DDPStrategy()}
+trainer = pl.Trainer(max_epochs=3, callbacks=[clb], **ddp)
+trainer.fit(module)
+```
+
+</td>
+</tr>
+
+</table>
+
+</div>
 
 ## [Examples](https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html#)
 
-<details>
-<summary>Training</summary>
-<p>
+Here is an example of how to train, validate and post-process the model
+on a tiny dataset of
+[images](https://drive.google.com/drive/folders/1plPnwyIkzg51-mLUXWTjREHgc1kgGrF4),
+[texts](https://github.com/OML-Team/open-metric-learning/blob/main/oml/utils/download_mock_dataset.py#L83),
+or
+[audios](https://drive.google.com/drive/folders/1NcKnyXqDyyYARrDETmhJcTTXegO3W0Ju).
+See more details on dataset
+[format](https://open-metric-learning.readthedocs.io/en/latest/oml/data.html).
 
-[comment]:vanilla-train-start
+SCROLL RIGHT FOR **IMAGES** > **TEXTS** > **AUDIOS**
+
+<div style="overflow-x: auto;">
+
+<table style="width: 100%; border-collapse: collapse; border-spacing: 0; margin: 0; padding: 0;">
+
+<tr>
+</tr>
+
+<tr>
+    <td style="text-align: left; padding: 0;"><b>IMAGES</b></td>
+    <td style="text-align: left; padding: 0;"><b>TEXTS</b></td>
+    <td style="text-align: left; padding: 0;"><b>AUDIOS</b></td>
+</tr>
+
+<tr>
+</tr>
+
+<tr>
+
+<td>
+
+[comment]:train-val-img-start
 ```python
-import torch
-from tqdm import tqdm
+from torch.optim import Adam
+from torch.utils.data import DataLoader
 
-from oml.datasets.base import DatasetWithLabels
-from oml.losses.triplet import TripletLossWithMiner
-from oml.miners.inbatch_all_tri import AllTripletsMiner
+from oml import datasets as d
+from oml.inference import inference
+from oml.losses import TripletLossWithMiner
+from oml.metrics import calc_retrieval_metrics_rr
+from oml.miners import HardTripletsMiner
 from oml.models import ViTExtractor
-from oml.samplers.balance import BalanceSampler
-from oml.utils.download_mock_dataset import download_mock_dataset
+from oml.registry import get_transforms_for_pretrained
+from oml.retrieval import RetrievalResults, AdaptiveThresholding
+from oml.samplers import BalanceSampler
+from oml.utils import get_mock_images_dataset
 
-dataset_root = "mock_dataset/"
-df_train, _ = download_mock_dataset(dataset_root)
+model = ViTExtractor.from_pretrained("vits16_dino").to("cpu").train()
+transform, _ = get_transforms_for_pretrained("vits16_dino")
 
-extractor = ViTExtractor("vits16_dino", arch="vits16", normalise_features=False).train()
-optimizer = torch.optim.SGD(extractor.parameters(), lr=1e-6)
+df_train, df_val = get_mock_images_dataset(global_paths=True)
+train = d.ImageLabeledDataset(df_train, transform=transform)
+val = d.ImageQueryGalleryLabeledDataset(df_val, transform=transform)
 
-train_dataset = DatasetWithLabels(df_train, dataset_root=dataset_root)
-criterion = TripletLossWithMiner(margin=0.1, miner=AllTripletsMiner(), need_logs=True)
-sampler = BalanceSampler(train_dataset.get_labels(), n_labels=2, n_instances=2)
-train_loader = torch.utils.data.DataLoader(train_dataset, batch_sampler=sampler)
+optimizer = Adam(model.parameters(), lr=1e-4)
+criterion = TripletLossWithMiner(0.1, HardTripletsMiner(), need_logs=True)
+sampler = BalanceSampler(train.get_labels(), n_labels=2, n_instances=2)
 
-for batch in tqdm(train_loader):
-    embeddings = extractor(batch["input_tensors"])
+
+# training 1 epoch
+for batch in DataLoader(train, batch_sampler=sampler):
+    embeddings = model(batch["input_tensors"])
     loss = criterion(embeddings, batch["labels"])
     loss.backward()
     optimizer.step()
     optimizer.zero_grad()
-
-    # info for logging: positive/negative distances, number of active triplets
     print(criterion.last_logs)
 
-```
-[comment]:vanilla-train-end
-</p>
-</details>
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1kntDAIdIZ9L40jcndguLAb-XqmCFOgS5?usp=sharing)
-<details>
-<summary>Validation</summary>
-<p>
+# validation by retrieving relevant items
+embeddings = inference(model, val, batch_size=4, num_workers=0)
+rr = RetrievalResults.from_embeddings(embeddings, val, n_items=3)
+rr = AdaptiveThresholding(n_std=2).process(rr)
+rr.visualize(query_ids=[2, 1], dataset=val, show=True)
+print(calc_retrieval_metrics_rr(rr, map_top_k=(3,), cmc_top_k=(1,)))
 
-[comment]:vanilla-validation-start
-```python
-import torch
-from tqdm import tqdm
 
-from oml.datasets.base import DatasetQueryGallery
-from oml.metrics.embeddings import EmbeddingMetrics
-from oml.models import ViTExtractor
-from oml.utils.download_mock_dataset import download_mock_dataset
-
-dataset_root = "mock_dataset/"
-_, df_val = download_mock_dataset(dataset_root)
-
-extractor = ViTExtractor("vits16_dino", arch="vits16", normalise_features=False).eval()
-
-val_dataset = DatasetQueryGallery(df_val, dataset_root=dataset_root)
-
-val_loader = torch.utils.data.DataLoader(val_dataset, batch_size=4)
-calculator = EmbeddingMetrics(extra_keys=("paths",))
-calculator.setup(num_samples=len(val_dataset))
-
-with torch.no_grad():
-    for batch in tqdm(val_loader):
-        batch["embeddings"] = extractor(batch["input_tensors"])
-        calculator.update_data(batch)
-
-metrics = calculator.compute_metrics()
-
-# Logging
-print(calculator.metrics)  # metrics
-print(calculator.metrics_unreduced)  # metrics without averaging over queries
-
-# Visualisation
-calculator.get_plot_for_queries(query_ids=[0, 2], n_instances=5)  # draw predictions on predefined queries
-calculator.get_plot_for_worst_queries(metric_name="OVERALL/map/5", n_queries=2, n_instances=5)  # draw mistakes
-calculator.visualize()  # draw mistakes for all the available metrics
 
 ```
-[comment]:vanilla-validation-end
-</p>
-</details>
+[comment]:train-val-img-end
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1O2o3k8I8jN5hRin3dKnAS3WsgG04tmIT?usp=sharing)
-<details>
-<summary>Training + Validation [Lightning and logging]</summary>
-<p>
+</td>
 
-[comment]:lightning-start
+<td>
+
+[comment]:train-val-txt-start
 ```python
-import pytorch_lightning as pl
-import torch
+from torch.optim import Adam
+from torch.utils.data import DataLoader
+from transformers import AutoModel, AutoTokenizer
 
-from oml.datasets.base import DatasetQueryGallery, DatasetWithLabels
-from oml.lightning.modules.extractor import ExtractorModule
-from oml.lightning.callbacks.metric import MetricValCallback
-from oml.losses.triplet import TripletLossWithMiner
-from oml.metrics.embeddings import EmbeddingMetrics
-from oml.miners.inbatch_all_tri import AllTripletsMiner
-from oml.models import ViTExtractor
-from oml.samplers.balance import BalanceSampler
-from oml.utils.download_mock_dataset import download_mock_dataset
-from oml.lightning.pipelines.logging import (
-    ClearMLPipelineLogger,
-    MLFlowPipelineLogger,
-    NeptunePipelineLogger,
-    TensorBoardPipelineLogger,
-    WandBPipelineLogger,
+from oml import datasets as d
+from oml.inference import inference
+from oml.losses import TripletLossWithMiner
+from oml.metrics import calc_retrieval_metrics_rr
+from oml.miners import NHardTripletsMiner
+from oml.models import HFWrapper
+from oml.retrieval import RetrievalResults, AdaptiveThresholding
+from oml.samplers import BalanceSampler
+from oml.utils import get_mock_texts_dataset
+
+model = HFWrapper(AutoModel.from_pretrained("bert-base-uncased"), 768).to("cpu").train()
+tokenizer = AutoTokenizer.from_pretrained("bert-base-uncased")
+
+df_train, df_val = get_mock_texts_dataset()
+train = d.TextLabeledDataset(df_train, tokenizer=tokenizer)
+val = d.TextQueryGalleryLabeledDataset(df_val, tokenizer=tokenizer)
+
+optimizer = Adam(model.parameters(), lr=1e-4)
+criterion = TripletLossWithMiner(
+    0.1, NHardTripletsMiner(n_positive=2, n_negative=2), need_logs=True
 )
+sampler = BalanceSampler(train.get_labels(), n_labels=2, n_instances=2)
 
-dataset_root = "mock_dataset/"
-df_train, df_val = download_mock_dataset(dataset_root)
 
-# model
-extractor = ViTExtractor("vits16_dino", arch="vits16", normalise_features=False)
+# training 1 epoch
+for batch in DataLoader(train, batch_sampler=sampler):
+    embeddings = model(batch["input_tensors"])
+    loss = criterion(embeddings, batch["labels"])
+    loss.backward()
+    optimizer.step()
+    optimizer.zero_grad()
+    print(criterion.last_logs)
 
-# train
-optimizer = torch.optim.SGD(extractor.parameters(), lr=1e-6)
-train_dataset = DatasetWithLabels(df_train, dataset_root=dataset_root)
-criterion = TripletLossWithMiner(margin=0.1, miner=AllTripletsMiner())
-batch_sampler = BalanceSampler(train_dataset.get_labels(), n_labels=2, n_instances=3)
-train_loader = torch.utils.data.DataLoader(train_dataset, batch_sampler=batch_sampler)
 
-# val
-val_dataset = DatasetQueryGallery(df_val, dataset_root=dataset_root)
-val_loader = torch.utils.data.DataLoader(val_dataset, batch_size=4)
-metric_callback = MetricValCallback(metric=EmbeddingMetrics(extra_keys=[train_dataset.paths_key,]), log_images=True)
+# validation by retrieving relevant items
+embeddings = inference(model, val, batch_size=4, num_workers=0)
+rr = RetrievalResults.from_embeddings(embeddings, val, n_items=3)
+rr = AdaptiveThresholding(n_std=2).process(rr)
+rr.visualize(query_ids=[2, 1], dataset=val, show=True)
+print(calc_retrieval_metrics_rr(rr, map_top_k=(3,), cmc_top_k=(1,)))
 
-# 1) Logging with Tensorboard
-logger = TensorBoardPipelineLogger(".")
 
-# 2) Logging with Neptune
-# logger = NeptunePipelineLogger(api_key="", project="", log_model_checkpoints=False)
-
-# 3) Logging with Weights and Biases
-# import os
-# os.environ["WANDB_API_KEY"] = ""
-# logger = WandBPipelineLogger(project="test_project", log_model=False)
-
-# 4) Logging with MLFlow locally
-# logger = MLFlowPipelineLogger(experiment_name="exp", tracking_uri="file:./ml-runs")
-
-# 5) Logging with ClearML
-# logger = ClearMLPipelineLogger(project_name="exp", task_name="test")
-
-# run
-pl_model = ExtractorModule(extractor, criterion, optimizer)
-trainer = pl.Trainer(max_epochs=3, callbacks=[metric_callback], num_sanity_val_steps=0, logger=logger)
-trainer.fit(pl_model, train_dataloaders=train_loader, val_dataloaders=val_loader)
 
 ```
-[comment]:lightning-end
-</p>
+[comment]:train-val-txt-end
+</td>
+
+<td>
+
+[comment]:train-val-audio-start
+```python
+from torch.optim import Adam
+from torch.utils.data import DataLoader
+
+from oml import datasets as d
+from oml.inference import inference
+from oml.losses import ArcFaceLoss
+from oml.metrics import calc_retrieval_metrics_rr
+from oml.models import ECAPATDNNExtractor
+from oml.retrieval import AdaptiveThresholding, RetrievalResults
+from oml.samplers import BalanceSampler
+from oml.utils import get_mock_audios_dataset
+
+model = ECAPATDNNExtractor.from_pretrained("ecapa_tdnn_taoruijie").to("cpu").train()
+
+df_train, df_val = get_mock_audios_dataset(global_paths=True)
+train = d.AudioLabeledDataset(df_train)
+val = d.AudioQueryGalleryLabeledDataset(df_val)
+
+optimizer = Adam(model.parameters(), lr=1e-4)
+criterion = ArcFaceLoss(m=0.2, s=30, in_features=192, num_classes=4)  # similar to paper
+sampler = BalanceSampler(train.get_labels(), n_labels=2, n_instances=2)
+
+
+# training 1 epoch
+for batch in DataLoader(train, batch_sampler=sampler):
+    embeddings = model(batch["input_tensors"])
+    loss = criterion(embeddings, batch["labels"])
+    loss.backward()
+    optimizer.step()
+    optimizer.zero_grad()
+    print(criterion.last_logs)
+
+
+# validation by retrieving relevant items
+embeddings = inference(model, val, batch_size=4, num_workers=0)
+rr = RetrievalResults.from_embeddings(embeddings, val, n_items=3)
+rr = AdaptiveThresholding(n_std=2).process(rr)
+rr.visualize_as_html(query_ids=[2, 1], dataset=val, show=True)
+print(calc_retrieval_metrics_rr(rr, map_top_k=(3,), cmc_top_k=(1,)))
+
+
+
+```
+[comment]:train-val-audio-end
+</td>
+
+</tr>
+
+<tr>
+</tr>
+
+<tr>
+
+<td>
+
+<details style="padding-bottom: 10px">
+<summary>Output</summary>
+
+```python
+{'active_tri': 0.125, 'pos_dist': 82.5, 'neg_dist': 100.5}  # batch 1
+{'active_tri': 0.0, 'pos_dist': 36.3, 'neg_dist': 56.9}     # batch 2
+
+{'cmc': {1: 0.75}, 'precision': {5: 0.75}, 'map': {3: 0.8}}
+
+```
+
+<img src="https://i.ibb.co/MVxBf80/retrieval-img.png" height="200px">
+
 </details>
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1bVUgdBGWvQgCkba2YtaIRVlUQUz7Q60Z?usp=share_link)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Fr4HhDOqmjx1hCFS30G3MlYjeqBW5vDg?usp=sharing)
+
+</td>
+
+<td>
+
+<details style="padding-bottom: 10px">
+<summary>Output</summary>
+
+```python
+{'active_tri': 0.0, 'pos_dist': 8.5, 'neg_dist': 11.0}  # batch 1
+{'active_tri': 0.25, 'pos_dist': 8.9, 'neg_dist': 9.8}  # batch 2
+
+{'cmc': {1: 0.8}, 'precision': {5: 0.7}, 'map': {3: 0.9}}
+
+```
+
+<img src="https://i.ibb.co/HqfXdYd/text-retrieval.png" height="200px">
+
+</details>
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/19o2Ox2VXZoOWOOXIns7mcs0aHJZgJWeO?usp=sharing)
+
+</td>
+
+<td>
+
+<details style="padding-bottom: 10px">
+<summary>Output</summary>
+
+```python
+{'active_tri': 0.25, 'pos_dist': 17.3, 'neg_dist': 18.4}  # batch 1
+{'active_tri': 0.0, 'pos_dist': 17.1, 'neg_dist': 18.5}   # batch 2
+
+{'cmc': {1: 1.0}, 'precision': {5: 1.0}, 'map': {3: 1.0}}
+
+```
+
+<img src="https://i.ibb.co/VWFNkJr0/audio.jpg" height="200px">
+
+</details>
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Sfz7xMdjXg634-3KmBPq8Zs6i_gbsWD1?usp=sharing)
+
+</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<br>
+
+[Extra illustrations, explanations and tips](https://github.com/OML-Team/open-metric-learning/tree/main/pipelines/features_extraction#training)
+for the code above.
+
+### Retrieval by trained model
+
+Here is an inference time example (in other words, retrieval on test set).
+The code below works for both texts and images.
+
 <details>
-<summary>Using a trained model for retrieval</summary>
+<summary><b>See example</b></summary>
 <p>
 
 [comment]:usage-retrieval-start
 ```python
-import torch
-
-from oml.const import MOCK_DATASET_PATH
-from oml.inference.flat import inference_on_images
+from oml.datasets import ImageQueryGalleryDataset
+from oml.inference import inference
 from oml.models import ViTExtractor
-from oml.registry.transforms import get_transforms_for_pretrained
-from oml.utils.download_mock_dataset import download_mock_dataset
-from oml.utils.misc_torch import pairwise_dist
+from oml.registry import get_transforms_for_pretrained
+from oml.utils import get_mock_images_dataset
+from oml.retrieval import RetrievalResults, AdaptiveThresholding
 
-_, df_val = download_mock_dataset(MOCK_DATASET_PATH)
-df_val["path"] = df_val["path"].apply(lambda x: MOCK_DATASET_PATH / x)
-queries = df_val[df_val["is_query"]]["path"].tolist()
-galleries = df_val[df_val["is_gallery"]]["path"].tolist()
+_, df_test = get_mock_images_dataset(global_paths=True)
+del df_test["label"]  # we don't need gt labels for doing predictions
 
-extractor = ViTExtractor.from_pretrained("vits16_dino")
+extractor = ViTExtractor.from_pretrained("vits16_dino").to("cpu")
 transform, _ = get_transforms_for_pretrained("vits16_dino")
 
-args = {"num_workers": 0, "batch_size": 8}
-features_queries = inference_on_images(extractor, paths=queries, transform=transform, **args)
-features_galleries = inference_on_images(extractor, paths=galleries, transform=transform, **args)
+dataset = ImageQueryGalleryDataset(df_test, transform=transform)
+embeddings = inference(extractor, dataset, batch_size=4, num_workers=0)
 
-# Now we can explicitly build pairwise matrix of distances or save you RAM via using kNN
-use_knn = False
-top_k = 3
+rr = RetrievalResults.from_embeddings(embeddings, dataset, n_items=5)
+rr = AdaptiveThresholding(n_std=3.5).process(rr)
+rr.visualize(query_ids=[0, 1], dataset=dataset, show=True)
 
-if use_knn:
-    from sklearn.neighbors import NearestNeighbors
-    knn = NearestNeighbors(algorithm="auto", p=2)
-    knn.fit(features_galleries)
-    dists, ii_closest = knn.kneighbors(features_queries, n_neighbors=top_k, return_distance=True)
-
-else:
-    dist_mat = pairwise_dist(x1=features_queries, x2=features_galleries)
-    dists, ii_closest = torch.topk(dist_mat, dim=1, k=top_k, largest=False)
-
-print(f"Top {top_k} items closest to queries are:\n {ii_closest}")
+# you get the ids of retrieved items and the corresponding distances
+print(rr)
 ```
 [comment]:usage-retrieval-end
-</p>
+
 </details>
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1S2nK6KaReDm-RjjdojdId6CakhhSyvfA?usp=share_link)
 
-[MORE EXAMPLES](https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html)
 
-[**Illustrations, explanations and tips**](https://github.com/OML-Team/open-metric-learning/tree/main/pipelines/features_extraction#training)
+### Retrieval by trained model: streaming & txt2im
+
+Here is an example where queries and galleries processed separately.
+* First, it may be useful for **streaming retrieval**, when a gallery (index) set is huge and fixed, but
+  queries are coming in batches.
+* Second, queries and galleries have different natures, for examples, **queries are texts, but galleries are images**.
+
+
+<details>
+<summary><b>See example</b></summary>
+<p>
+
+[comment]:usage-streaming-retrieval-start
+```python
+import pandas as pd
+
+from oml.datasets import ImageBaseDataset
+from oml.inference import inference
+from oml.models import ViTExtractor
+from oml.registry import get_transforms_for_pretrained
+from oml.retrieval import RetrievalResults, ConstantThresholding
+from oml.utils import get_mock_images_dataset
+
+extractor = ViTExtractor.from_pretrained("vits16_dino").to("cpu")
+transform, _ = get_transforms_for_pretrained("vits16_dino")
+
+paths = pd.concat(get_mock_images_dataset(global_paths=True))["path"]
+galleries, queries1, queries2 = paths[:20], paths[20:22], paths[22:24]
+
+# gallery is huge and fixed, so we only process it once
+dataset_gallery = ImageBaseDataset(galleries, transform=transform)
+embeddings_gallery = inference(extractor, dataset_gallery, batch_size=4, num_workers=0)
+
+# queries come "online" in stream
+for queries in [queries1, queries2]:
+    dataset_query = ImageBaseDataset(queries, transform=transform)
+    embeddings_query = inference(extractor, dataset_query, batch_size=4, num_workers=0)
+
+    # for the operation below we are going to provide integrations with vector search DB like QDrant or Faiss
+    rr = RetrievalResults.from_embeddings_qg(
+        embeddings_query=embeddings_query, embeddings_gallery=embeddings_gallery,
+        dataset_query=dataset_query, dataset_gallery=dataset_gallery
+    )
+    rr = ConstantThresholding(th=80).process(rr)
+    rr.visualize_qg([0, 1], dataset_query=dataset_query, dataset_gallery=dataset_gallery, show=True)
+    print(rr)
+```
+[comment]:usage-streaming-retrieval-end
+
+</details>
 
 ## [Pipelines](https://github.com/OML-Team/open-metric-learning/tree/main/pipelines)
 
@@ -509,7 +866,42 @@ See [Pipelines](https://github.com/OML-Team/open-metric-learning/blob/main/pipel
 * Feature extractor [pipeline](https://github.com/OML-Team/open-metric-learning/tree/main/pipelines/features_extraction)
 * Retrieval re-ranking [pipeline](https://github.com/OML-Team/open-metric-learning/tree/main/pipelines/postprocessing)
 
-## [Zoo](https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/zoo.html)
+## [Zoo: Images](https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/zoo.html#zoo-images)
+
+You can use an image model from our Zoo or
+use other arbitrary models after you inherited it from [IExtractor](https://open-metric-learning.readthedocs.io/en/latest/contents/interfaces.html#iextractor).
+
+<details style="padding-bottom: 15px">
+<summary><b>See how to use models</b></summary>
+<p>
+
+[comment]:zoo-image-start
+```python
+from oml.const import CKPT_SAVE_ROOT as CKPT_DIR, MOCK_DATASET_PATH as DATA_DIR
+from oml.models import ViTExtractor
+from oml.registry import get_transforms_for_pretrained
+
+model = ViTExtractor.from_pretrained("vits16_dino").eval()
+transforms, im_reader = get_transforms_for_pretrained("vits16_dino")
+
+img = im_reader(DATA_DIR / "images" / "circle_1.jpg")  # put path to your image here
+img_tensor = transforms(img)
+# img_tensor = transforms(image=img)["image"]  # for transforms from Albumentations
+
+features = model(img_tensor.unsqueeze(0))
+
+# Check other available models:
+print(list(ViTExtractor.pretrained_models.keys()))
+
+# Load checkpoint saved on a disk:
+model_ = ViTExtractor(weights=CKPT_DIR / "vits16_dino.ckpt", arch="vits16", normalise_features=False)
+```
+[comment]:zoo-image-end
+
+</p>
+</details>
+
+### Image models zoo
 
 Models, trained by us.
 The metrics below are for **224 x 224** images:
@@ -550,33 +942,89 @@ The metrics below are for 224 x 224 images:
 |    `ResnetExtractor.from_pretrained("resnet50_moco_v2")`     |          0.493           |       0.267        |    0.264     |  0.149   |
 | `ResnetExtractor.from_pretrained("resnet50_imagenet1k_v1")`  |          0.515           |       0.284        |    0.455     |  0.247   |
 
-**The metrics may be different from the ones reported by papers,
+*The metrics may be different from the ones reported by papers,
 because the version of train/val split and usage of bounding boxes may differ.*
 
-### How to use models from Zoo?
+## [Zoo: Texts](https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/zoo.html#zoo-texts)
 
-[comment]:zoo-start
-```python
-from oml.const import CKPT_SAVE_ROOT as CKPT_DIR, MOCK_DATASET_PATH as DATA_DIR
-from oml.models import ViTExtractor
-from oml.registry.transforms import get_transforms_for_pretrained
+Here is a lightweight integration with [HuggingFace Transformers](https://github.com/huggingface/transformers) models.
+You can replace it with other arbitrary models inherited from [IExtractor](https://open-metric-learning.readthedocs.io/en/latest/contents/interfaces.html#iextractor).
 
-model = ViTExtractor.from_pretrained("vits16_dino")
-transforms, im_reader = get_transforms_for_pretrained("vits16_dino")
-
-img = im_reader(DATA_DIR / "images" / "circle_1.jpg")  # put path to your image here
-img_tensor = transforms(img)
-# img_tensor = transforms(image=img)["image"]  # for transforms from Albumentations
-
-features = model(img_tensor.unsqueeze(0))
-
-# Check other available models:
-print(list(ViTExtractor.pretrained_models.keys()))
-
-# Load checkpoint saved on a disk:
-model_ = ViTExtractor(weights=CKPT_DIR / "vits16_dino.ckpt", arch="vits16", normalise_features=False)
+```shell
+pip install open-metric-learning[nlp]
 ```
-[comment]:zoo-end
+
+<details style="padding-bottom: 15px">
+<summary><b>See how to use models</b></summary>
+<p>
+
+[comment]:zoo-text-start
+```python
+from transformers import AutoModel, AutoTokenizer
+
+from oml.models import HFWrapper
+
+model = AutoModel.from_pretrained('bert-base-uncased').eval()
+tokenizer = AutoTokenizer.from_pretrained('bert-base-uncased')
+extractor = HFWrapper(model=model, feat_dim=768)
+
+inp = tokenizer(text="Hello world", return_tensors="pt", add_special_tokens=True)
+embeddings = extractor(inp)
+```
+[comment]:zoo-text-end
+
+</p>
+</details>
+
+Note, we don't have our own text models zoo at the moment.
+
+## [Zoo: Audios](https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/zoo.html#zoo-audios)
+
+
+You can use an audio model from our Zoo or
+use other arbitrary models after you inherited it from [IExtractor](https://open-metric-learning.readthedocs.io/en/latest/contents/interfaces.html#iextractor).
+
+```shell
+pip install open-metric-learning[audio]
+```
+
+<details style="padding-bottom: 15px">
+<summary><b>See how to use models</b></summary>
+<p>
+
+[comment]:zoo-audio-start
+```python
+import torchaudio
+
+from oml.models import ECAPATDNNExtractor
+from oml.const import CKPT_SAVE_ROOT as CKPT_DIR, MOCK_AUDIO_DATASET_PATH as DATA_DIR
+
+# replace it by your actual paths
+ckpt_path = CKPT_DIR / "ecapa_tdnn_taoruijie.pth"
+file_path = DATA_DIR / "voices" / "voice0_0.wav"
+
+model = ECAPATDNNExtractor(weights=ckpt_path, arch="ecapa_tdnn_taoruijie", normalise_features=False).to("cpu").eval()
+audio, sr = torchaudio.load(file_path)
+
+if audio.shape[0] > 1:
+    audio = audio.mean(dim=0, keepdim=True)  # mean by channels
+if sr != 16000:
+    audio = torchaudio.functional.resample(audio, sr, 16000)
+
+embeddings = model.extract(audio)
+```
+[comment]:zoo-audio-end
+
+</p>
+</details>
+
+### Audio models zoo
+
+|                            model                             | Vox1_O | Vox1_E | Vox1_H |
+|:------------------------------------------------------------:|:------:|:------:|:------:|
+| `ECAPATDNNExtractor.from_pretrained("ecapa_tdnn_taoruijie")` |  0.86  |  1.18  |  2.17  |
+
+*The metrics above represent Equal Error Rate (EER). Lower is better.*
 
 ## [Contributing guide](https://open-metric-learning.readthedocs.io/en/latest/oml/contributing.html)
 
@@ -595,7 +1043,7 @@ I want to thank people who worked with me on that module:
 [Sergey Kolesnikov](https://github.com/Scitator)
 and others.
 
-I would like to thank people who continue working on this pipeline when it became a separe project:
+I would like to thank people who continue working on this pipeline when it became a separate project:
 [Julia Shenshina](https://github.com/julia-shenshina),
 [Misha Kindulov](https://github.com/b0nce),
 [Aron Dik](https://github.com/dapladoc),

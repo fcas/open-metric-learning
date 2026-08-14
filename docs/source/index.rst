@@ -7,6 +7,11 @@
 
 OML is a PyTorch-based framework to train and validate the models producing high-quality embeddings.
 
+.. mdinclude:: ../../docs/readme/library_features.md
+
+.. raw:: html
+
+    <br>
 
 .. toctree::
    :caption: OML
@@ -29,11 +34,9 @@ OML is a PyTorch-based framework to train and validate the models producing high
 
 .. toctree::
    :caption: Postprocessing
-   :maxdepth: 1
+   :maxdepth: 2
 
-   postprocessing/python_examples
-   postprocessing/zoo
-   postprocessing/pipelines
+   postprocessing/home
 
 .. toctree::
    :caption: Contents
@@ -49,4 +52,4 @@ OML is a PyTorch-based framework to train and validate the models producing high
    contents/lightning
    contents/utils
    contents/ddp
-   contents/postprocessing
+   contents/retrieval

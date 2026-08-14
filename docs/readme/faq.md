@@ -1,4 +1,7 @@
 <details>
+<summary>FAQ</summary>
+
+<details>
 <summary>Why do I need OML?</summary>
 <p>
 
@@ -34,7 +37,7 @@ Well, it makes sense as a starting point. But there are several possible drawbac
 
 [PML](https://github.com/KevinMusgrave/pytorch-metric-learning) is the popular library for Metric Learning,
 and it includes a rich collection of losses, miners, distances, and reducers; that is why we provide straightforward
-[examples](https://github.com/OML-Team/open-metric-learning#usage-with-pytorch-metric-learning) of using them with OML.
+[examples](https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html#usage-with-pytorch-metric-learning) of using them with OML.
 Initially, we tried to use PML, but in the end, we came up with our library, which is more pipeline / recipes oriented.
 That is how OML differs from PML:
 
@@ -55,7 +58,7 @@ That is how OML differs from PML:
 * OML is integrated with [PyTorch Lightning](https://www.pytorchlightning.ai/), so, we can use the power of its
   [Trainer](https://pytorch-lightning.readthedocs.io/en/stable/common/trainer.html).
   This is especially helpful when we work with DDP, so, you compare our
-  [DDP example](https://open-metric-learning.readthedocs.io/en/latest/examples/python.html)
+  [DDP example](https://open-metric-learning.readthedocs.io/en/latest/feature_extraction/python_examples.html#usage-with-pytorch-lightning)
   and the
   [PMLs one](https://github.com/KevinMusgrave/pytorch-metric-learning/blob/master/examples/notebooks/DistributedTripletMarginLossMNIST.ipynb).
   By the way, PML also has [Trainers](https://kevinmusgrave.github.io/pytorch-metric-learning/trainers/), but it's not
@@ -184,7 +187,7 @@ OML with your favourite framework after the implementation of the necessary wrap
 Yes. To run the experiment with [Pipelines](https://github.com/OML-Team/open-metric-learning/blob/main/pipelines/)
 you only need to write a converter
 to our format (it means preparing the
-`.csv` table with 5 predefined columns).
+`.csv` table with a few predefined columns).
 That's it!
 
 Probably we already have a suitable pre-trained model for your domain
@@ -192,15 +195,16 @@ in our *Models Zoo*. In this case, you don't even need to train it.
 </p>
 </details>
 
+
 <details>
-<summary>Can OML process texts, sounds and other modalities?</summary>
+<summary>Can I export models to ONNX?</summary>
 <p>
 
-You can adapt OML to make it work not only with images.
-Just open one of the examples and replace `Dataset` remaining the rest of the pipeline the same or almost the same.
-There is several people who successfully used OML for texts in their real-world projects.
-
-Unfortunately, we don't have ready-to-use tutorials for this kind of usage at the moment.
-
+Currently, we don't support exporting models to ONNX directly.
+However, you can use the built-in PyTorch capabilities to achieve this. For more information, please refer to this [issue](https://github.com/OML-Team/open-metric-learning/issues/592).
 </p>
 </details>
+
+</details>
+
+

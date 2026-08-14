@@ -12,7 +12,7 @@ num_workers: 0
 cache_size: 0
 
 transforms_train:
-  name: augs_albu
+  name: norm_resize_albu_clip
   args:
     im_size: 64
 
@@ -61,6 +61,7 @@ logger:
     tracking_uri: "file:./ml-runs"
 
 metric_for_checkpointing: OVERALL/cmc/1
+mode_for_checkpointing: max
 
 max_epochs: 2
 valid_period: 1
